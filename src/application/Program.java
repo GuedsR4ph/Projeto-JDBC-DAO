@@ -17,9 +17,17 @@ public class Program {
 		
 		System.out.println(seller);
 		
+		System.out.println();
 		System.out.println("=====TEST 2: seller findByDepartment =====");
 		Department department =  new Department(7, null);
 		List<Seller> list = sd.findByDepartment(department);
+		for (Seller s : list) {
+			System.out.println(s);
+		}
+		
+		System.out.println();
+		System.out.println("=====TEST 3: seller findAll =====");
+		list = sd.findAll();
 		for (Seller s : list) {
 			System.out.println(s);
 		}
