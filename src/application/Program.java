@@ -1,5 +1,6 @@
 package application;
 
+import java.util.Date;
 import java.util.List;
 
 import model.dao.DaoFactory;
@@ -19,7 +20,7 @@ public class Program {
 		
 		System.out.println();
 		System.out.println("=====TEST 2: seller findByDepartment =====");
-		Department department =  new Department(7, null);
+		Department department =  new Department(2, null);
 		List<Seller> list = sd.findByDepartment(department);
 		for (Seller s : list) {
 			System.out.println(s);
@@ -32,5 +33,10 @@ public class Program {
 			System.out.println(s);
 		}
 		
+		System.out.println();
+		System.out.println("=====TEST 4: seller insert =====");
+		Seller newSeller = new Seller(null, "Kevin Ferreira", "kevinferreira@gmail.com",new Date(), 2950.00, department);
+		sd.insert(newSeller);
+		System.out.println("Inserted! New id = "+newSeller.getId());
 	}
 }
