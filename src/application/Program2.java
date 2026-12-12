@@ -23,11 +23,11 @@ public class Program2 {
 			System.out.println(d);
 		}
 		
-		System.out.println();
-		System.out.println("=====TESTE 3 : department insert=====");
-		Department newDep = new Department(null, "Costumes");
-		dd.insert(newDep);
-		System.out.println("Department inserted!");
+		//System.out.println();
+		//System.out.println("=====TESTE 3 : department insert=====");
+		//Department newDep = new Department(null, "Costumes");
+		//dd.insert(newDep);
+		//System.out.println("Department inserted!");
 		
 		System.out.println();
 		System.out.println("=====TESTE 4 : department deleteById=====");
@@ -35,5 +35,12 @@ public class Program2 {
 		int id = sc.nextInt();
 		dd.deleteById(id);
 		System.out.println("Department deleted!");
+		
+		System.out.println();
+		System.out.println("=====TESTE 5 : department update=====");
+		dep = dd.findById(3);
+		dep.setName("Kids & Teens");
+		dd.update(dep);
+		System.out.println("Update completed!");
 	}
 }
